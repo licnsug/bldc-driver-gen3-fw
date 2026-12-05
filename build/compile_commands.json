@@ -1,0 +1,248 @@
+[
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\main.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\main.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\main.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\main.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\syscalls.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\syscalls.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\syscalls.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\syscalls.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\sysmem.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\sysmem.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\sysmem.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\sysmem.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\at32m412_416_wk_config.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\at32m412_416_wk_config.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\at32m412_416_wk_config.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\at32m412_416_wk_config.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\at32m412_416_int.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\at32m412_416_int.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\at32m412_416_int.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\at32m412_416_int.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\wk_system.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\wk_system.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\project\\src\\wk_system.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\project\\src\\wk_system.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\startup_at32m412_416.s.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\startup_at32m412_416.s",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\startup_at32m412_416.s",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\startup_at32m412_416.s.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_crc32.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_crc32.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_crc32.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_crc32.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_record.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_record.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_record.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_record.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_uart.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_uart.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_uart.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_uart.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_service.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_service.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_service.c",
+  "output": "CMakeFiles\\AT32M412KBT7_wsdj.dir\\IAP\\iap_service.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\AT32M412KBT7_boot.dir\\startup_at32m412_416.s.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\startup_at32m412_416.s",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\startup_at32m412_416.s",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\startup_at32m412_416.s.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\boot_main.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\boot_main.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\boot_main.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\boot_main.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\boot_flash.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\boot_flash.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\boot_flash.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\boot_flash.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_crc32.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_crc32.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_crc32.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_crc32.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_proto.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_proto.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_proto.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_proto.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_record.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_record.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_record.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_record.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/IAP -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_uart.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_uart.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\IAP\\iap_uart.c",
+  "output": "CMakeFiles\\AT32M412KBT7_boot.dir\\IAP\\iap_uart.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\cmsis\\cm4\\device_support\\system_at32m412_416.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\cmsis\\cm4\\device_support\\system_at32m412_416.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\cmsis\\cm4\\device_support\\system_at32m412_416.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\cmsis\\cm4\\device_support\\system_at32m412_416.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_crm.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_crm.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_crm.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_crm.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_tmr.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_tmr.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_tmr.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_tmr.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_ertc.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_ertc.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_ertc.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_ertc.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_gpio.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_gpio.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_gpio.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_gpio.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_i2c.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_i2c.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_i2c.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_i2c.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_usart.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_usart.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_usart.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_usart.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_pwc.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_pwc.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_pwc.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_pwc.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_adc.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_adc.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_adc.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_adc.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_spi.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_spi.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_spi.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_spi.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_dma.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_dma.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_dma.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_dma.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_debug.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_debug.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_debug.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_debug.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_flash.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_flash.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_flash.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_flash.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_crc.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_crc.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_crc.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_crc.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_wwdt.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_wwdt.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_wwdt.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_wwdt.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_wdt.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_wdt.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_wdt.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_wdt.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_exint.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_exint.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_exint.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_exint.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_misc.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_misc.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_misc.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_misc.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_scfg.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_scfg.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_scfg.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_scfg.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_can.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_can.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_can.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_can.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_dac.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_dac.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_dac.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_dac.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_cmp.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_cmp.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_cmp.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_cmp.c.obj"
+},
+{
+  "directory": "E:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/build",
+  "command": "C:\\Users\\lenovo\\AppData\\Local\\at32-tools\\gcc-arm-none-eabi\\V10.3\\bin\\arm-none-eabi-gcc.exe -DAT32M412KBT7 -DDEBUG -DUSE_STDPERIPH_DRIVER -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/project/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/drivers/inc -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/core_support -IE:/AT32/AT32Project/wsdj3/AT32M412KBT7_wsdj/libraries/cmsis/cm4/device_support  -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_op.c.obj -c E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_op.c",
+  "file": "E:\\AT32\\AT32Project\\wsdj3\\AT32M412KBT7_wsdj\\libraries\\drivers\\src\\at32m412_416_op.c",
+  "output": "cmake\\at32_workbench\\CMakeFiles\\AT32_Drivers.dir\\__\\__\\libraries\\drivers\\src\\at32m412_416_op.c.obj"
+}
+]

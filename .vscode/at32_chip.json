@@ -1,0 +1,11 @@
+{
+  "projectName": "AT32M412KBT7_wsdj",
+  "chip": "AT32M412KBT7",
+  "series": "AT32M412",
+  "productLine": "Motor",
+  "flash": "128KB+28KB",
+  "sram": "16KB",
+  "frequency": "180MHz",
+  "core": "M4F",
+  "package": "LQFP48"
+}
