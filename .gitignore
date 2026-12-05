@@ -1,0 +1,15 @@
+# CMake/Ninja build outputs
+build/
+tmp/
+
+# Python generated files
+**/__pycache__/
+*.py[cod]
+
+# Generated native test executable
+IAP/test/test_iap.exe
+IAP/test/test_iap
+
+# Accidental empty files
+$null
+VTOR
