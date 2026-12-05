@@ -6,6 +6,15 @@
 
 ---
 
+## 相关仓库 / Related Repositories
+
+| 仓库 / Repository | 内容 / Content |
+|---|---|
+| [**bldc-driver-gen3**](https://github.com/licnsug/bldc-driver-gen3) | **硬件**：原理图、PCB、3D 模型 / **Hardware**: schematic, PCB, 3D model |
+| **本仓库 / This repo** | 固件：AT32M412KBT7 驱动程序（开发中）/ Firmware: AT32M412 driver code (WIP) |
+
+---
+
 ## 项目状态
 
 🚧 **开发进行中**，每天提交一点进展。接口和目录结构可能调整。
